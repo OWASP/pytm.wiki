@@ -194,7 +194,7 @@ Port
 \                                       .security.physical            Port is expected to be physically
                                                                       secured from access (e.g. tamper seals)
 Port                                                                  
-\           protected.method                                          Port protected by unspecified
+\            protected.method                                         Port protected by unspecified
                                                                       security requirements
 \                                       .authentication               Port is protected by authentication to
                                                                       access (e.g. challenge-response,
