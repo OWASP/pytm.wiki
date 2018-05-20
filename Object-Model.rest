@@ -299,3 +299,60 @@ Edge         is.type                                                  Edge repre
                                         PORT                          (object reference) to Node B (object
                                                                       reference)
 ============ ========================== ============================= ================================================
+
+METADATA Descriptors
+--------------------
+
+============ ========================== ================= =================== ========================================
+Source       Relationship               Target            Qualifiers          Meaning
+============ ========================== ================= =================== =======================================
+Node         metadata                   name                                  A name for the Node
+\                                       label                                 A label for the Node, for
+                                                                              diagramming and reference
+\                                       namespace                             Referential labels for grouping
+\                                       created_by                            Who designed, implemented, or 
+                                                                              delivered the Node
+\                                       sourced_from      Internal-TeamName;  The source of the Node is
+                                                          Vendor-Name         an internal team (name) or 
+                                                                              a vendor (name)
+\                                       source_repo_ref                       Source repository for this Node
+\                                       scan_project                          Code analysis project, if applicable
+\                                       version                               Version string
+\                                       codename                              Codename for this Node, if applicable
+\                                       sku                                   SKU for Node (containing or
+                                                                              top level Nodes only)
+\                                       part_type                             Type of device or component 
+                                                                              (containing or top level Nodes only)
+\                                       description                           Free-form text description of
+                                                                              the Node - what it is, what it 
+                                                                              does, etc
+\                                       notes                                 Free-form notes for additional 
+                                                                              information
+\                                       market
+\                                                         Any;                Unspecified market as target for Node
+\                                                         Unknown;            Unknown market target
+\                                                         Consumer;           Sample market - consumer
+\                                                         Automotive;         Sample market - automotive
+\                                                         Healthcare;         Sample market - healthcare
+\                                                         Internal OEM;       Node is expected to be consumed by
+                                                                              internal teams only
+\                                                         Customer Support    Node is for customer support and
+                                                                              maintenance use only
+Edge         metadata                   name                                  A name for the Edge
+\                                       label                                 A label for the Edge, for diagramming
+                                                                              and reference
+Port         metadata                   name                                  A name for the Port
+\                                       label                                 A label for the Port, for diagramming
+                                                                              and reference
+\                                       port              None;               The physical or logical port assignment
+                                                          Unknown;
+                                                          Variable;
+                                                          PORT_NUMBER
+\                                       protocol          ANY;                The protocol associated with this Port
+                                                          API;
+                                                          Other
+\                                       service_name                          A common service name exposed by Port
+Data         metadata                   name                                  A name for this Data
+\                                       label                                 A label for this Data, for diagramming
+                                                                              and reference
+============ ========================== ================= =================== =======================================
