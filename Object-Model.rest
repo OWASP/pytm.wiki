@@ -328,15 +328,14 @@ Node         metadata                   name                                  A 
                                                                               does, etc
 \                                       notes                                 Free-form notes for additional 
                                                                               information
-\                                       market
-\                                                         Any;                Unspecified market as target for Node
-\                                                         Unknown;            Unknown market target
-\                                                         Consumer;           Sample market - consumer
-\                                                         Automotive;         Sample market - automotive
-\                                                         Healthcare;         Sample market - healthcare
-\                                                         Internal OEM;       Node is expected to be consumed by
+\                                       market            Any;                Unspecified market as target for Node
+                                                          Unknown;            Unknown market target
+                                                          Consumer;           Sample market - consumer
+                                                          Automotive;         Sample market - automotive
+                                                          Healthcare;         Sample market - healthcare
+                                                          Internal OEM;       Node is expected to be consumed by
                                                                               internal teams only
-\                                                         Customer Support    Node is for customer support and
+                                                          Customer Support    Node is for customer support and
                                                                               maintenance use only
 Edge         metadata                   name                                  A name for the Edge
 \                                       label                                 A label for the Edge, for diagramming
