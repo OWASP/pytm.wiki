@@ -1,0 +1,41 @@
+When looking at an object for threat modeling and architectural modeling, it is important to keep in mind the object's characteristics and functions.
+
+**Note: I'm including this information for discussion purposes, and considering that while the core focus of this project may be to do "just threat modeling", with simple architectures and diagrams, the technology could be built in such a way as to describe arbitrary objects (architectural units), diagram them, diagram their connections to other objects, and to assess their state individually or as connected units.**
+
+System Description Language
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This section details a description language for systems, which can be used to perform analysis for purposes such as finding security weaknesses. Systems are described in terms of Nodes (process, object, or entity), Edges (channel or path), and Data (abstract objects).
+
+  * Nodes are themselves sub-systems and can be subjects for refinement.
+  * The parent system is a Node 
+  * Nodes operate on, generate, or connect to Data, and may also open communication channels (Edges) as a listener, or   
+    client, or both, to other Nodes
+  * Nodes have properties and metadata which provide useful information about the construction, operation, and 
+    ownership of a subsystem.
+  * Data are themselves Nodes; reading or writing data requires an Edge
+  * Descriptions may be recursive and self-referential
+
+Entity Relationships
+--------------------
+
+====== ============ ======= =================================================
+Source Relationship Target  Meaning
+====== ============ ======= =================================================
+System contains     System; Systems can contain other Systems 
+                    Node    (as sub-systems, or to define relationships 
+                            between Systems)
+                            Systems can contain Nodes
+Node   contains     Node    Nodes can contain Nodes
+Node   connects_to  Port    Nodes can communicate to Nodes (initiator)
+Node   exposes      Port    Nodes can communicate to Nodes (target)
+Node   calls        Node    Nodes communicate more directly (exe calling a 
+                            library, for example)
+Node   reads        Data
+Node   writes       Data 
+Edge   connects     Node;   Edges connect 2 Nodes, or a Node
+                    Port    to a Port, or 2 Ports (and their
+                            containing Nodes), and describe the
+                            path between them
+Edge   transports   Data    Data Edges transport Data (object reference)
+====== ============ ======= =================================================
