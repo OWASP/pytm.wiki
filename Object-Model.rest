@@ -55,121 +55,121 @@ Node         is.type                                                  Node is of
 \                                       .cloud.PaaS                   Cloud - Platform as a Service
 \                                       .mobile                       Mobile - platform independent or
                                                                       generic, or unknown
-                                        .mobile.ios                   Mobile - iOS target
-                                        .mobile.android               Mobile - Android target
-                                        .mobile.windows               Mobile - Windows CE or Mobile target
-                                        .containerized                Containerized system - Docker or other
+\                                       .mobile.ios                   Mobile - iOS target
+\                                       .mobile.android               Mobile - Android target
+\                                       .mobile.windows               Mobile - Windows CE or Mobile target
+\                                       .containerized                Containerized system - Docker or other
                                                                       container subtype
-                                        .singleton                    Process - singleton
-                                        .driver                       Process - device driver
-                                        .kernel_object                Process - kernel module
-                                        .firmware                     Process - embedded firmware
-                                        .hardware                     Hardware device
-                                        .protected                    Process - protected memory module
-                                        .os                           Operating System (default: unknown or any)
-                                        .os.windows                   Operating System - Windows
-                                        .os.linux                     Operating System - Linux
-                                        .os.mac_os                    Operating System - Mac OS
-                                        .os.bsd                       Operating System - BSD (any)
-                                        .os.android                   Operating System - Android
-                                        .os.ios                       Operating System - iOS
-                                        .os.rtos                      Operating System - Any real-time OS
+\                                       .singleton                    Process - singleton
+\                                       .driver                       Process - device driver
+\                                       .kernel_object                Process - kernel module
+\                                       .firmware                     Process - embedded firmware
+\                                       .hardware                     Hardware device
+\                                       .protected                    Process - protected memory module
+\                                       .os                           Operating System (default: unknown or any)
+\                                       .os.windows                   Operating System - Windows
+\                                       .os.linux                     Operating System - Linux
+\                                       .os.mac_os                    Operating System - Mac OS
+\                                       .os.bsd                       Operating System - BSD (any)
+\                                       .os.android                   Operating System - Android
+\                                       .os.ios                       Operating System - iOS
+\                                       .os.rtos                      Operating System - Any real-time OS
 Node         sourced_from               .unknown                      Node is sourced from some unknown entity
-                                        .internal                     Custom development by Company
-                                        .open_source                  Sourced from an open source project or 
+\                                       .internal                     Custom development by Company
+\                                       .open_source                  Sourced from an open source project or 
                                                                       under an open source license
-                                        .commercial                   Sourced from a commercial vendor
+\                                       .commercial                   Sourced from a commercial vendor
                                                                       or under a commercial license
-                                        .gov                          Sourced from a government entity
+\                                       .gov                          Sourced from a government entity
 Node         protected_method           .unknown                      Process integrity protected by unknown method
-                                        .none                         Process integrity unprotected
-                                        .signed                       Process or module signed by single key
-                                        .signed.cross                 Process or module signed by a cross-cert
-                                        .signed.dual                  Process or module signed multiple times
-                                        .encrypted                    Process or module encrypted
+\                                       .none                         Process integrity unprotected
+\                                       .signed                       Process or module signed by single key
+\                                       .signed.cross                 Process or module signed by a cross-cert
+\                                       .signed.dual                  Process or module signed multiple times
+\                                       .encrypted                    Process or module encrypted
 Node         delivered_as               .source                       Module delivered in source form
-                                        .binary                       Module delivered packaged in an 
+\                                       .binary                       Module delivered packaged in an 
                                                                       unspecified format
-                                        .binary.msi                   Module packaged as MSI
-                                        .binary.rpm                   Module packaged as RPM
-                                        .binary.apk                   Module packaged as APK
-                                        .binary.deb                   Module packaged as DEB
-                                        .binary.ipk                   Module packaged as IPKG or OPKG
-                                        .archive                      Module packaged as an archive (default: any)
-                                        .archive.jar                  Module packaged as JAR
-                                        .archive.war                  Module packaged as WAR
-                                        .archive.ear                  Module packaged as EAR
-                                        .archive.cab                  Module packaged as CAB
-                                        .archive.zip                  Module packaged as zip
+\                                       .binary.msi                   Module packaged as MSI
+\                                       .binary.rpm                   Module packaged as RPM
+\                                       .binary.apk                   Module packaged as APK
+\                                       .binary.deb                   Module packaged as DEB
+\                                       .binary.ipk                   Module packaged as IPKG or OPKG
+\                                       .archive                      Module packaged as an archive (default: any)
+\                                       .archive.jar                  Module packaged as JAR
+\                                       .archive.war                  Module packaged as WAR
+\                                       .archive.ear                  Module packaged as EAR
+\                                       .archive.cab                  Module packaged as CAB
+\                                       .archive.zip                  Module packaged as zip
 Node         uses.source                                              Module built from source (default: any)
-                                        .c                            Module built from source code written in C
-                                        .cpp                          Module built from source code written in C++
-                                        .c#                           Module built from source code written in C#
-                                        .java                         Module built from source code written in Java
-                                        .js                           Module built from source code written in
+\                                       .c                            Module built from source code written in C
+\                                       .cpp                          Module built from source code written in C++
+\                                       .c#                           Module built from source code written in C#
+\                                       .java                         Module built from source code written in Java
+\                                       .js                           Module built from source code written in
                                                                       JavaScript
-                                        .python                       Module built from source code written in Python
-                                        .python.2                     Module built from source code written 
+\                                       .python                       Module built from source code written in Python
+\                                       .python.2                     Module built from source code written 
                                                                       in Python 2.x
-                                        .python.3                     Module built from source code written 
+\                                       .python.3                     Module built from source code written 
                                                                       in Python 3.x
-                                        .perl                         Module built from source code written 
+\                                       .perl                         Module built from source code written 
                                                                       in Perl
-                                        .kotlin                       Module built from source code written 
+\                                       .kotlin                       Module built from source code written 
                                                                       in Kotlin
-                                        .swift                        Module built from source code written in Swift
-                                        .objective_c                  Module built from source code written 
+\                                       .swift                        Module built from source code written in Swift
+\                                       .objective_c                  Module built from source code written 
                                                                       in Objective-C
-                                        .objective_cpp                Module built from source code written 
+\                                       .objective_cpp                Module built from source code written 
                                                                       in Objective-C++
-                                        .dalvik                       Module built from source code written 
+\                                       .dalvik                       Module built from source code written 
                                                                       in Android Java
-                                        .html                         Module built from source code written in HTML
-                                        .html5                        Module built from source code written in HTML5
-                                        .xml                          Module built from source code written 
+\                                       .html                         Module built from source code written in HTML
+\                                       .html5                        Module built from source code written in HTML5
+\                                       .xml                          Module built from source code written 
                                                                       in XML or XPath
-                                        .go                           Module built from source code written in Go
+\                                       .go                           Module built from source code written in Go
 Node         uses.technology            .cryptography                 Module uses cryptography for any purpose
-                                        .cryptography.hashing         Module uses hashing (SHA, MD, etc)
-                                        .cryptography.hashing.hmac    Module uses HMACs
-                                        .cryptography.symmetric_enc   Module uses symmetric encryption
-                                        .cryptography.asymmetric_enc  Module uses asymmetric encryption
-                                        .cryptography.dig_sig         Module performs or verifies digital signatures
-                                        .cryptography.pgp_gpg         Module uses PGP, GPG, or equivalent 
+\                                       .cryptography.hashing         Module uses hashing (SHA, MD, etc)
+\                                       .cryptography.hashing.hmac    Module uses HMACs
+\                                       .cryptography.symmetric_enc   Module uses symmetric encryption
+\                                       .cryptography.asymmetric_enc  Module uses asymmetric encryption
+\                                       .cryptography.dig_sig         Module performs or verifies digital signatures
+\                                       .cryptography.pgp_gpg         Module uses PGP, GPG, or equivalent 
                                                                       technologies
-                                        .identity                     Module uses any method for identity
+\                                       .identity                     Module uses any method for identity
                                                                       and authentication
-                                        .identity.pki                 Module uses public/private key pairs
+\                                       .identity.pki                 Module uses public/private key pairs
                                                                       as part of identity decisions
-                                        .identity.x509                Module uses x509 certificates for
+\                                       .identity.x509                Module uses x509 certificates for
                                                                       any purpose
-                                        .identity.shared_secret       Module uses pre-shared secrets for identity
-                                        .identity.kerberos            Module uses Kerberos for identity
+\                                       .identity.shared_secret       Module uses pre-shared secrets for identity
+\                                       .identity.kerberos            Module uses Kerberos for identity
                                                                       and authentication
-                                        .identity.oauth               Module uses OAuth for identity and
+\                                       .identity.oauth               Module uses OAuth for identity and
                                                                       authentication
-                                        .identity.saml                Module uses SAML for identity and
+\                                       .identity.saml                Module uses SAML for identity and
                                                                       authentication
-                                        .identity.openid              Module uses OpenID for identity and
+\                                       .identity.openid              Module uses OpenID for identity and
                                                                       authentication
-                                        .secure_boot                  Module performs or relies on Secure
+\                                       .secure_boot                  Module performs or relies on Secure
                                                                       Boot (or Trusted Boot, Verified Boot, etc)
 Node         requires                   .assurance                    Unit requires any type of assurance
                                                                       for any reason
-                                        .assurance.security           Unit requires security assurance
-                                        .assurance.fail_safe          Unit must be fail safe
-                                        .assurance.safety             Unit must be safe or is part of a
+\                                       .assurance.security           Unit requires security assurance
+\                                       .assurance.fail_safe          Unit must be fail safe
+\                                       .assurance.safety             Unit must be safe or is part of a
                                                                       functionally safe system
-                                        .assurance.privacy            Unit must maintain privacy
-                                        .assurance.thread_safe        Unit must be thread safe
-                                        .privileges.root              Process is expected or must run as
+\                                       .assurance.privacy            Unit must maintain privacy
+\                                       .assurance.thread_safe        Unit must be thread safe
+\                                       .privileges.root              Process is expected or must run as
                                                                       root or other elevated privileged user
-                                        .privileges.setuid            Process can execute as temporarily
+\                                       .privileges.setuid            Process can execute as temporarily
                                                                       privileged (e.g. to open restricted
                                                                       ports)
-                                        .privileges.sudo              Process is expected to support
+\                                       .privileges.sudo              Process is expected to support
                                                                       temporary user granted elevation of
                                                                       privileges
-                                        .privileges.user              Process is expected or must run as
+\                                       .privileges.user              Process is expected or must run as
                                                                       a standard non-privileged user
 ============ ========================== ============================= ================================================
