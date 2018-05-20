@@ -183,7 +183,7 @@ PORT Attribute Descriptors
 ============ ========================== ============================= ================================================
 Source       Relationship               Target                        Meaning
 ============ ========================== ============================= ================================================
-Port         
+Port                                                                  
 \            requires                   .security                     Port requires security capabilities of
                                                                       any type
 \                                       .security.authentication      Port requires authentication to
@@ -193,7 +193,7 @@ Port
                                                                       access externally (e.g. by firewall rules)
 \                                       .security.physical            Port is expected to be physically
                                                                       secured from access (e.g. tamper seals)
-Port
+Port                                                                  
 \           protected.method                                          Port protected by unspecified
                                                                       security requirements
 \                                       .authentication               Port is protected by authentication to
@@ -204,6 +204,7 @@ Port
 \                                       .physical                     Port is protected by physical security
                                                                       from access (e.g. tamper seals)
 ============ ========================== ============================= ================================================
+
 
 DATA Attribute Descriptors
 --------------------------
@@ -247,4 +248,54 @@ Data         is_type                                                  Data is of
 \                                       .ip.internal                  Data is internal or company confidential 
                                                                       intellectual property
 \                                       .ip.3rd_party                 Data is 3rd party intellectual property
+============ ========================== ============================= ================================================
+
+EDGE Attribute Descriptors
+--------------------------
+
+============ ========================== ============================= ================================================
+Source       Relationship               Target                        Meaning
+============ ========================== ============================= ================================================
+Edge         is.type                                                  Edge represents connectivity over
+                                                                      an unknown channel or method
+\                                       .physical                     Connectivity is over an undefined
+                                                                      embedded (physical) channel or method
+\                                       .physical.i2c                 Connectivity is over i2c
+\                                       .physical.spi                 Connectivity is over SPI
+\                                       .physical.jtag                Connectivity is over JTAG
+\                                       .physical.usb                 Connectivity is over USB
+\                                       .physical.infiniband          Connectivity is over Infiniband
+\                                       .physical.memory              Connectivity is through shared memory
+\                                       .network                      Connectivity is over any network type
+\                                       .network.tcp                  Connectivity is over any TCP network
+\                                       .network.tls                  Connectivity is over the TLS protocol 
+                                                                      (1.2 or newer)
+\                                       .network.ssl                  Connectivity is over the SSL or
+                                                                      legacy TLS protocols (any SSL, or
+                                                                      TLS 1.0 or 1.1)
+\                                       .network.ipv4                 Connectivity is over a generic IPv4 link
+\                                       .network.ipv6                 Connectivity is over a generic IPv6 link
+\                                       .network.ipsec                Connectivity is over an IPSec or VPN link
+\                                       .network.mutual_tls           Connectivity is over a Mutual TLS channel
+\                                       .network.dtls                 Connectivity is over DTLS
+\                                       .network.udp                  Connectivity is over a generic UDP link
+\                                       .network.usb                  Connectivity is over a USB-based network
+\                                       .network.ipc                  Connectivity is over IPC sockets
+                                                                      (local) or named pipes
+\                                       .network.bt                   Connectivity is over Bluetooth
+\                                       .network.ble                  Connectivity is over Bluetooth Low Energy
+\                                       .file                         Connectivity is file based (any)
+\                                       .file.nfs                     File based connectivity - NFS
+\                                       .file.webdav                  File based connectivity - WebDav
+\                                       .file.encryptfs               File based connectivity - encryptfs
+\                                       .file.ext4                    File based connectivity - ext4
+\                                       .file.ntfs                    File based connectivity - NTFS
+\                                       .file.luks                    File based connectivity - LUKS
+\            persistence                                              The channel persistence and
+                                                                      reliability characteristics are unknown
+\            transports                 DATA                          Data (object reference) flows over
+                                                                      this channel
+\            anchors                    NODE;                         This channel connects Node A
+                                        PORT                          (object reference) to Node B (object
+                                                                      reference)
 ============ ========================== ============================= ================================================
