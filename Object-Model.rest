@@ -2,6 +2,10 @@ When looking at an object for threat modeling and architectural modeling, it is 
 
 *Note: I'm including this information for discussion purposes, and considering that while the core focus of this project may be to do "just threat modeling", with simple architectures and diagrams, the technology could be built in such a way as to describe arbitrary objects (architectural units), diagram them, diagram their connections to other objects, and to assess their state individually or as connected units.*
 
+Table of Contents
+.. contents::
+
+
 System Description Language
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
