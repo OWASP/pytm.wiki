@@ -176,3 +176,75 @@ Node         requires                   .assurance                    Unit requi
 \                                       .privileges.user              Process is expected or must run as
                                                                       a standard non-privileged user
 ============ ========================== ============================= ================================================
+
+PORT Attribute Descriptors
+--------------------------
+
+============ ========================== ============================= ================================================
+Source       Relationship               Target                        Meaning
+============ ========================== ============================= ================================================
+Port         
+\            requires                   .security                     Port requires security capabilities of
+                                                                      any type
+\                                       .security.authentication      Port requires authentication to
+                                                                      access (e.g. challenge-response,
+                                                                      mutual TLS, etc)
+\                                       .security.process_control     Port is expected to be controlled for
+                                                                      access externally (e.g. by firewall rules)
+\                                       .security.physical            Port is expected to be physically
+                                                                      secured from access (e.g. tamper seals)
+Port
+\           protected.method                                          Port protected by unspecified
+                                                                      security requirements
+\                                       .authentication               Port is protected by authentication to
+                                                                      access (e.g. challenge-response,
+                                                                      mutual TLS, etc)
+\                                       .access_control               Port is protected by control for
+                                                                      access externally (e.g. by firewall rules)
+\                                       .physical                     Port is protected by physical security
+                                                                      from access (e.g. tamper seals)
+============ ========================== ============================= ================================================
+
+DATA Attribute Descriptors
+--------------------------
+
+============ ========================== ============================= ================================================
+Source       Relationship               Target                        Meaning
+============ ========================== ============================= ================================================
+Data         encoding                   .none                         Data is raw bits
+\                                       .markup                       Data is encoded in an undefined format
+\                                       .markup.sgml                  Data is encoded as SGML
+\                                       .markup.yaml                  Data is encoded as YAML
+\                                       .markup.xml                   Data is encoded as XML
+\                                       .markup.json                  Data is encoded as JSON
+\                                       .markup.protobuf              Data is encoded as Protobuf
+\                                       .markup.properties            Data is encoded as Properties 
+                                                                      (name:value pairs)
+\                                       .serialized                   Data is serialization output from any language
+Data         protected_by               .none                         Data is un-protected at rest or in transit
+\                                       .encrypted                    Data is protected by encryption 
+                                                                      (e.g. AES or PKI)
+\                                       .dig_sig                      Data is protected by a digital signature 
+                                                                      (e.g. XML-DSIG, PGP, etc)
+\                                       .crc                          Data is protected by a CRC
+Data         requires                   .security                     Data is sensitive and requires 
+                                                                      security assurance
+\                                       .security.none                Data is non-sensitive or requires 
+                                                                      no security assurance
+\                                       .security.confidentiality     Data is sensitive and requires confidentiality
+\                                       .security.integrity           Data is sensitive and requires integrity
+\                                       .security.availability        Data is sensitive and requires availability
+\                                       .privacy                      Data is sensitive and requires privacy
+Data         is_type                                                  Data is of an unknown or undefined type
+\                                       .internal_only                Data is expected to be internal to Company
+\                                       .user                         Data is customer facing but not user defined
+\                                       .user.pii                     Data is user PII
+\                                       .user.phi                     Data is user PHI
+\                                       .user.pci                     Data is user financial data
+\                                       .user.voice                   Data is user voice data
+\                                       .user_defined                 Data is generated or defined by a user
+\                                       .security_sensitive           Data is arbitrary security sensitive data
+\                                       .ip.internal                  Data is internal or company confidential 
+                                                                      intellectual property
+\                                       .ip.3rd_party                 Data is 3rd party intellectual property
+============ ========================== ============================= ================================================
