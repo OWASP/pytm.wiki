@@ -47,13 +47,13 @@ NODE Attribute Descriptors
 Subject      Attribute Prefix           Attribute Qualifiers          Meaning
 ============ ========================== ============================= ================================================
 Node         is.type                                                  Node is of any type (default: unknown)
-                                        .embedded                     Node is an embedded process (non-
+\                                       .embedded                     Node is an embedded process (non-
                                                                       desktop, mobile, or cloud)
-                                        .cloud                        Node is any cloud component
-                                        .cloud.SaaS                   Cloud - Software as a Service
-                                        .cloud.IaaS                   Cloud - Infrastructure as a Service
-                                        .cloud.PaaS                   Cloud - Platform as a Service
-                                        .mobile                       Mobile - platform independent or
+\                                       .cloud                        Node is any cloud component
+\                                       .cloud.SaaS                   Cloud - Software as a Service
+\                                       .cloud.IaaS                   Cloud - Infrastructure as a Service
+\                                       .cloud.PaaS                   Cloud - Platform as a Service
+\                                       .mobile                       Mobile - platform independent or
                                                                       generic, or unknown
                                         .mobile.ios                   Mobile - iOS target
                                         .mobile.android               Mobile - Android target
