@@ -30,8 +30,8 @@ System contains     System; Systems can contain other Systems
                             between Systems)
                             Systems can contain Nodes
 Node   contains     Node    Nodes can contain Nodes
-Node   connects_to  Port    Nodes can communicate to Nodes (initiator)
-Node   exposes      Port    Nodes can communicate to Nodes (target)
+Node   connects_to  Node    Nodes can communicate to Nodes (initiator)
+Node   exposes      Node    Nodes can communicate to Nodes (target)
 Node   calls        Node    Nodes communicate more directly (exe calling a 
                             library, for example)
 Node   reads        Data
