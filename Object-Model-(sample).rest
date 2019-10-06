@@ -330,10 +330,10 @@ Node         metadata                   name                                  A 
                                                                               information
 \                                       market            Any;                * Unspecified market as target for Node
                                                           Unknown;            * Unknown market target
-                                                          Consumer;           * Sample market - consumer
-                                                          Automotive;         * Sample market - automotive
-                                                          Healthcare;         * Sample market - healthcare
-                                                          Internal OEM;       * Node is expected to be consumed by
+                                                          Sample-1;           * Sample market 1
+                                                          Sample-2;           * Sample market 2
+                                                          Sample-3;           * Sample market 3
+                                                          Internal;           * Node is expected to be consumed by
                                                                                 internal teams only
                                                           Customer Support    * Node is for customer support and
                                                                                 maintenance use only
