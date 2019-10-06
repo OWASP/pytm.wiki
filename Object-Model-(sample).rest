@@ -25,7 +25,8 @@ Entity Relationships
 ====== ============ ======= =================================================
 Source Relationship Target  Meaning
 ====== ============ ======= =================================================
-System contains     System; Systems can contain other Systems 
+System contains     System; A System is a type of Node that can contain 
+                            other Systems 
                     Node    (as sub-systems, or to define relationships 
                             between Systems)
                             Systems can contain Nodes
