@@ -1,0 +1,83 @@
+== Object Types
+
+* TM
+* Server
+* ExternalEntity
+* DataFlow
+* Datastore
+* Actor
+* Process
+* SetOfProcesses
+* Boundary
+* Lambda
+* Data
+** CredentialsLife
+* Threat
+* Threats
+* Finding
+
+== Attributes
+
+=== TM
+
+The _TM_ object is used by pytm internally to manage all the data associated with a model (for drawing and threat analysis).
+
+=== Server
+
+The _Server_ object 
+
+
+=== Data
+
+The _Data_ object represents a single piece of data that traverses the system.
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|Name | | |
+
+|Description | | |
+
+|Classification |What is the classification of this data | |
+
+|isPII |Is this data considered personally identifiable information | |
+
+|isCredentials |Is this data representing credentials | |
+
+|credentialsLife |If credentials, what is the ''lifetime'' of the data | |See Enumerations section
+
+|isStored |Is this data going to be stored by the destination target | |
+
+|isDestEncryptedAtRest |Is this data encrypted at rest by the destination target | |
+
+|isSourceEncryptedAtRest |Is this data encrypted at rest by the source object | |
+
+|carriedBy |Which DataFlow objects ''carry'' this data | |
+
+|processedBy |Which objects will store or process this data | |
+
+|======================================================================================================================
+
+
+== Enumerations
+
+* credentialsLife
+* classification
+
+=== CredentialsLife
+
+The _CredentialsLife_ enum represents the lifetime or revocation process for data that are credentials.
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|NONE |Not Applicable | |
+|UNKNOWN |Unknown lifetime or revocation process | |
+|SHORT |Short lived (for some definition of _short_) | |
+|LONG |Long lived (for some definition of _long_) | |If forever (equivalent to HARDCODED?)
+|AUTO |Long lived with no expiration but can be invalidated by some automatic process | |
+|MANUAL |Long lived with no expiration but can be invalidated by some manual process | |
+|HARDCODED |Long lived - forever, cannot be invalidated | |
+
+|======================================================================================================================
+
