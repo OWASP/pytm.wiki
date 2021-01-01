@@ -25,37 +25,6 @@
 
 The _TM_ object is used by pytm internally to manage all the data associated with a model (for drawing and threat analysis).
 
-=== Server
-
-The _Server_ object is an Asset that _processes_ data. While this object can be used generically as a data connection unit, it is 
-geared more for a web server of some time than a generic thing.
-
-|======================================================================================================================
-|Attribute |Meaning |Used in Threats |Notes
-
-|providesConfidentiality | | |
-|providesIntegrity | | |
-|validatesHeaders | | |
-|encodesHeaders | | |
-|implementsCSRFToken | | |
-|isResilient | | |
-|usesSessionTokens | | |
-|usesEncryptionAlgorithm | | |
-|usesCache | | |
-|usesVPN | | |
-|usesCodeSigning | | |
-|validatesContentType | | |
-|invokesScriptFilters | | |
-|usesStrongSessionIdentifiers | | |
-|usesLatestTLSversion | | |
-|implementsServerSideValidation | | |
-|usesXMLParser | | |
-|disablesDTD | | |
-|implementsStrictHTTPValidation | | |
-|implementsPOLP | | |
-
-|======================================================================================================================
-
 
 === Data
 
@@ -85,6 +54,58 @@ The _Data_ object represents a single piece of data that traverses the system.
 |carriedBy |Which DataFlow objects ''carry'' this data | |
 
 |processedBy |Which objects will store or process this data | |
+
+|======================================================================================================================
+
+
+=== Element
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|name |Name of element | |
+|description |Description of element | |
+|inBoundary |The _trust boundary_ this element resides | |
+|inScope |*Boolean* If this element is within the scope of the model | |
+|maxClassification |Maximum data sensitivity this element can "handle" | |For some definition of "handle"
+|findings |Threats that apply to this element | |Populated by pytm
+|overrides |Overrides set on findings | |
+|levels |List of levels to draw in the model for this element | |
+
+|======================================================================================================================
+
+
+=== Asset
+
+
+=== Server
+
+The _Server_ object is an Asset that _processes_ data. While this object can be used generically as a data connection unit, it is 
+geared more for a web server of some time than a generic thing.
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|providesConfidentiality | | |
+|providesIntegrity | | |
+|validatesHeaders | | |
+|encodesHeaders | | |
+|implementsCSRFToken | | |
+|isResilient | | |
+|usesSessionTokens | | |
+|usesEncryptionAlgorithm | | |
+|usesCache | | |
+|usesVPN | | |
+|usesCodeSigning | | |
+|validatesContentType | | |
+|invokesScriptFilters | | |
+|usesStrongSessionIdentifiers | | |
+|usesLatestTLSversion | | |
+|implementsServerSideValidation | | |
+|usesXMLParser | | |
+|disablesDTD | | |
+|implementsStrictHTTPValidation | | |
+|implementsPOLP | | |
 
 |======================================================================================================================
 
