@@ -88,9 +88,6 @@ The _Data_ object represents a single piece of data that traverses the system.
 
 == Enumerations
 
-* credentialsLife
-* classification
-
 === CredentialsLife
 
 The _CredentialsLife_ enum represents the lifetime or revocation process for data that are credentials.
@@ -105,6 +102,24 @@ The _CredentialsLife_ enum represents the lifetime or revocation process for dat
 |AUTO |Long lived with no expiration but can be invalidated by some automatic process | |
 |MANUAL |Long lived with no expiration but can be invalidated by some manual process | |
 |HARDCODED |Long lived - forever, cannot be invalidated | |
+
+|======================================================================================================================
+
+=== Classification
+
+The _Classification_ enum represents the sensitivity of Data, based some understanding of the user as to the relative 
+sensitivity levels defined by pytm. For example, "Public" data may be still kept within the confines of a certain set
+of users, or may be for general consumption (aka "public facing").
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|UNKNOWN |Unknown sensitivity | |Default
+|PUBLIC |Information which can be shared for "public" consumption | |User defines what "public" represents to them
+|RESTRICTED | | |
+|SENSITIVE | | |
+|SECRET | | |
+|TOP_SECRET | | |
 
 |======================================================================================================================
 
