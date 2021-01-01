@@ -102,6 +102,19 @@ a single process or component.
 
 |======================================================================================================================
 
+
+=== ExternalEntity
+
+An _ExternalEntity_ is an `Asset` that represents a process or system external to the model (but with a connection to something
+in the model).
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|hasPhysicalAccess |*Boolean* | | (?)
+|======================================================================================================================
+
+
 === Server
 
 The _Server_ object is an Asset that _processes_ data. While this object can be used generically as a data connection unit, it is 
