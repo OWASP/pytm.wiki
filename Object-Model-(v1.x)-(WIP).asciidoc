@@ -24,11 +24,12 @@
 === TM
 
 The _TM_ object is used by pytm internally to manage all the data associated with a model (for drawing and threat analysis).
-
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L603
 
 === Data
 
 The _Data_ object represents a single piece of data that traverses the system.
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L1122
 
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
@@ -50,6 +51,8 @@ The _Data_ object represents a single piece of data that traverses the system.
 
 === Element
 
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L962
+
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
 
@@ -69,6 +72,7 @@ The _Data_ object represents a single piece of data that traverses the system.
 
 An _Asset_ is an `Element` (i.e. inherits all attributes from `Element`) that has incoming or outgoing data flows, and represents
 a single process or component.
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L1182
 
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
@@ -107,6 +111,7 @@ a single process or component.
 
 An _ExternalEntity_ is an `Asset` that represents a process or system external to the model (but with a connection to something
 in the model).
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L1313
 
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
@@ -119,6 +124,7 @@ in the model).
 
 The _Server_ object is an Asset that _processes_ data. While this object can be used generically as a data connection unit, it is 
 geared more for a web server of some time than a generic thing.
+https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L1274
 
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
