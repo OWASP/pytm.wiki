@@ -77,6 +77,40 @@ The _Data_ object represents a single piece of data that traverses the system.
 
 === Asset
 
+An _Asset_ is an `Element` (i.e. inherits all attributes from `Element`) that has incoming or outgoing data flows, and represents
+a single process or component.
+
+|======================================================================================================================
+|Attribute |Meaning |Used in Threats |Notes
+
+|port |Default incoming port | |Assumes TCP only, and single listening service
+|isEncrypted |*Boolean* If the incoming data flow is encrypted | |Presumably by TLS (?)
+|protocol |Default protocol for incoming data flow | |
+|data |Default data type for incoming flow | |
+|inputs |Incoming `Dataflow`s | |
+|outputs |Outbound `Dataflow`s | |
+|onAWS |*Boolean* If the Asset resides on AWS | |If you want to model non-AWS cloud services, subclass this.
+|isHardened |*Boolean* If the Asset is hardened | |For some definition of "hardened"
+|implementsAuthenticationScheme |*Boolean* If the Asset performs some form of authentication | |
+|implementsNonce |*Boolean* If the Asset creates nonces for any reason | |
+|handlesResources |*Boolean* | | (?)
+|definesConnectionTimeout |*Boolean* | | (?)
+|authenticatesDestination |*Boolean* Asset verifies the target of the outbound data flow in some way | |
+|checksDestinationRevocation |*Boolean* If verification of target outbound flow involves certs, checks if the cert is revoked | |
+|authenticatesSource |*Boolean* | | May be used for Mutual TLS (?)
+|authorizesSource |*Boolean* | | (?)
+|hasAccessControl |*Boolean* If Asset performs any form of access control | |
+|validatesInput|*Boolean* If Asset validates incoming data | |
+|sanitizesInput |*Boolean* If Asset performs data sanitization on incoming data | |
+|checksInputBounds |*Boolean* If Asset checks any input data | | Duplicate with `validatesInput` or `sanitizesInput`?
+|encodesOutput |*Boolean* If Asset performs any data encoding on outbound data | |
+|handlesResourceConsumption |*Boolean* | | (?)
+|authenticationScheme | | | (?)
+|usesEnvironmentVariables |*Boolean* If Asset uses any environment variables | |
+|OS |Which OS this Asset runs on or uses | |
+|providesIntegrity |*Boolean* | | (?)
+
+|======================================================================================================================
 
 === Server
 
