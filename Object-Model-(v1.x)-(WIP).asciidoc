@@ -34,25 +34,15 @@ The _Data_ object represents a single piece of data that traverses the system.
 |Attribute |Meaning |Used in Threats |Notes
 
 |Name | | |
-
 |Description | | |
-
 |Classification |What is the classification of this data | |
-
 |isPII |Is this data considered personally identifiable information | |
-
 |isCredentials |Is this data representing credentials | |
-
 |credentialsLife |If credentials, what is the ''lifetime'' of the data | |See Enumerations section
-
 |isStored |Is this data going to be stored by the destination target | |If only derived data is stored, this should be False
-
 |isDestEncryptedAtRest |Is this data encrypted at rest by the destination target | |
-
 |isSourceEncryptedAtRest |Is this data encrypted at rest by the source object | |
-
 |carriedBy |Which DataFlow objects ''carry'' this data | |
-
 |processedBy |Which objects will store or process this data | |
 
 |======================================================================================================================
@@ -120,26 +110,26 @@ geared more for a web server of some time than a generic thing.
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
 
-|providesConfidentiality | | |
-|providesIntegrity | | |
-|validatesHeaders | | |
-|encodesHeaders | | |
-|implementsCSRFToken | | |
-|isResilient | | |
-|usesSessionTokens | | |
-|usesEncryptionAlgorithm | | |
-|usesCache | | |
-|usesVPN | | |
-|usesCodeSigning | | |
-|validatesContentType | | |
-|invokesScriptFilters | | |
-|usesStrongSessionIdentifiers | | |
-|usesLatestTLSversion | | |
-|implementsServerSideValidation | | |
-|usesXMLParser | | |
-|disablesDTD | | |
-|implementsStrictHTTPValidation | | |
-|implementsPOLP | | |
+|providesConfidentiality |*Boolean* | | (?)
+|providesIntegrity |*Boolean* | | (?)
+|validatesHeaders |*Boolean* If Server validates headers in some communications | |
+|encodesHeaders |*Boolean* If Server encodes headers in some commnunications | |
+|implementsCSRFToken |*Boolean* If Server implements CSRF tokens | |
+|isResilient |*Boolean* | | (?)
+|usesSessionTokens |*Boolean* If Server supports sessions | |
+|usesEncryptionAlgorithm |The encryption algorithm used (if any) | |
+|usesCache |*Boolean* | | (?)
+|usesVPN |*Boolean* | | (?)
+|usesCodeSigning |*Boolean* If Server artifact is digitally signed | |
+|validatesContentType |*Boolean* If Server validates Content-Type values | |
+|invokesScriptFilters |*Boolean* | | (?)
+|usesStrongSessionIdentifiers |*Boolean* If Server implements strong session ids | |For some definition of "strong"
+|usesLatestTLSversion |*Boolean* If Server uses the latest TLS version | |TLS 1.2 and 1.3 are "latest"
+|implementsServerSideValidation |*Boolean* If Server implements validation on the server | |Should be `True` if any `validates` option is `True`
+|usesXMLParser |*Boolean* If Server supports the parsing of XML | |
+|disablesDTD |*Boolean* | | (?)
+|implementsStrictHTTPValidation |*Boolean* | | (?)
+|implementsPOLP |*Boolean* If Server implements the Principle of Least Privilege | |Contributes to isHardened (?)
 
 |======================================================================================================================
 
