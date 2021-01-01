@@ -93,7 +93,7 @@ The _Data_ object represents a single piece of data that traverses the system.
 
 === CredentialsLife
 
-The _CredentialsLife_ enum represents the lifetime or revocation process for data that are credentials.
+The _CredentialsLife_ attribute represents the lifetime or revocation process for data that are credentials, and uses the `Lifetime` enum.
 
 |======================================================================================================================
 |Attribute |Meaning |Used in Threats |Notes
