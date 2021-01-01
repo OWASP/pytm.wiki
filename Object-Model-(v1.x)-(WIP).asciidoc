@@ -173,7 +173,8 @@ https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/
 |handlesInterruptions |*Boolean* | | (?)
 |implementsAPI |*Boolean* | |
 
----
+// Pick up from here
+
 |usesSessionTokens |*Boolean* If Server supports sessions | |
 |usesEncryptionAlgorithm |The encryption algorithm used (if any) | |
 |usesCache |*Boolean* | | (?)
