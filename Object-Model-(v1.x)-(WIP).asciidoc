@@ -155,7 +155,8 @@ https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/
 
 === Process
 
-The _Process_ object is an `Asset` that is similar to `Server` in that it _processes_ data and has some common attributes. 
+The _Process_ object is an `Asset` that is similar to `Server` in that it _processes_ data and has some common attributes.
+Process contains attributes commonly found in web servers, among other process types. 
 https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/pytm.py#L1397
 
 |======================================================================================================================
@@ -171,23 +172,17 @@ https://github.com/izar/pytm/blob/59822fe2b2f562d2903dfb4c7a8edf72b996d322/pytm/
 |handlesResourceConsumption |*Boolean* | | (?)
 |handlesCrashes |*Boolean* | | (?)
 |handlesInterruptions |*Boolean* | | (?)
-|implementsAPI |*Boolean* | |
-
-// Pick up from here
-
-|usesSessionTokens |*Boolean* If Server supports sessions | |
-|usesEncryptionAlgorithm |The encryption algorithm used (if any) | |
-|usesCache |*Boolean* | | (?)
-|usesVPN |*Boolean* | | (?)
-|usesCodeSigning |*Boolean* If Server artifact is digitally signed | |
-|validatesContentType |*Boolean* If Server validates Content-Type values | |
-|invokesScriptFilters |*Boolean* | | (?)
+|implementsAPI |*Boolean* If Process implements an API | |
+|usesSecureFunctions |*Boolean* | | (?)
+|environment | | | (?)
+|disablesiFrames|*Boolean* If Process disables iFrames | |
+|usesParameterizedInput |*Boolean* | | (?)
+|allowsClientSideScripting |*Boolean* | | (?)
+|encryptsCookies |*Boolean* If Process encrypts cookies that it sets | |
+|usesMFA |*Boolean* If Process uses multi-factor authentication for incoming requests or session establishment | |
+|encryptsSessionData |*Boolean* If Process encrypts session data it sets | |
+|verifySessionIdentifiers |*Boolean* If Process verifies session ids it sets | |
 |usesStrongSessionIdentifiers |*Boolean* If Server implements strong session ids | |For some definition of "strong"
-|usesLatestTLSversion |*Boolean* If Server uses the latest TLS version | |TLS 1.2 and 1.3 are "latest"
-|implementsServerSideValidation |*Boolean* If Server implements validation on the server | |Should be `True` if any `validates` option is `True`
-|usesXMLParser |*Boolean* If Server supports the parsing of XML | |
-|disablesDTD |*Boolean* | | (?)
-|implementsStrictHTTPValidation |*Boolean* | | (?)
 |implementsPOLP |*Boolean* If Server implements the Principle of Least Privilege | |Contributes to isHardened (?)
 
 |======================================================================================================================
